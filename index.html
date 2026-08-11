@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevNest — Learn HTML, CSS, JavaScript & Bootstrap</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="shortcut icon" href="./favicon.ico" type="image/x-icon">
+</head>
+<body>
+
+<div id="page-loader">
+  <div class="loader-logo">Dev<span>Nest</span></div>
+</div>
+
+
+
+
+
+<nav class="navbar navbar-expand-lg" id="mainNavbar">
+  <div class="container">
+    <a class="navbar-brand" href="#home">Dev<span>Nest</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-center gap-1">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+        <li class="nav-item"><a class="nav-link" href="#roadmap">Roadmap</a></li>
+        <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+        <li class="nav-item ms-2"><a class="nav-link btn-nav-signup" href="#signup">Sign Up</a></li>
+        <li class="nav-item">
+          <button class="theme-toggle" id="themeToggle" title="Toggle dark mode">
+            <i class="fas fa-moon" id="themeIcon"></i>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section id="home" class="reveal">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-12 col-md-6 mb-4 mb-md-0">
+        <div class="hero-badge">4 Courses — Start Today</div>
+        <h1 class="hero-title">
+          Build the Web.<br>
+          <span>Master the Stack.</span>
+        </h1>
+        <p class="hero-sub">Learn HTML, CSS, JavaScript, and Bootstrap — the core technologies every web developer needs. Hands-on projects, real code, zero fluff.</p>
+        <div>
+          <a href="#courses" class="btn-primary-custom">Start Learning</a>
+          <a href="#roadmap" class="btn-outline-custom">View Roadmap</a>
+        </div>
+        <div class="d-flex gap-4 mt-4">
+          <div>
+            <div style="font-size:1.5rem; font-weight:800; color:var(--dark)">4</div>
+            <div style="font-size:0.85rem; color:var(--text-muted)">Courses</div>
+          </div>
+          <div style="width:1px;background:var(--border)"></div>
+          <div>
+            <div style="font-size:1.5rem;font-weight:800;color:var(--dark)">100%</div>
+            <div style="font-size:0.85rem;color:var(--text-muted)">Practical</div>
+          </div>
+          <div style="width:1px;background:var(--border)"></div>
+          <div>
+            <div style="font-size:1.5rem;font-weight:800;color:var(--dark)">Free</div>
+            <div style="font-size:0.85rem;color:var(--text-muted)">To Start</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6">
+        <div class="hero-code-block">
+          <div class="code-dots">
+            <div class="code-dot" style="background:#f87171"></div>
+            <div class="code-dot" style="background:#fde68a"></div>
+            <div class="code-dot" style="background:#86efac"></div>
+          </div>
+          <div class="code-content">
+            <div><span class="c-gray">// courses data</span></div>
+            <div><span class="c-purple">const</span> <span class="c-blue">courses</span> <span class="c-white">= [</span></div>
+            <div>&nbsp;&nbsp;<span class="c-yellow">"HTML Fundamentals"</span><span class="c-white">,</span></div>
+            <div>&nbsp;&nbsp;<span class="c-yellow">"CSS Mastery"</span><span class="c-white">,</span></div>
+            <div>&nbsp;&nbsp;<span class="c-yellow">"JavaScript Pro"</span><span class="c-white">,</span></div>
+            <div>&nbsp;&nbsp;<span class="c-yellow">"Bootstrap UI"</span></div>
+            <div><span class="c-white">];</span></div>
+            <br>
+            <div><span class="c-purple">function</span> <span class="c-green">daysLeft</span><span class="c-white">(date) {</span></div>
+            <div>&nbsp;&nbsp;<span class="c-purple">const</span> <span class="c-blue">ms</span> <span class="c-white">= </span><span class="c-red">MS_IN_A_DAY</span><span class="c-white">;</span></div>
+            <div>&nbsp;&nbsp;<span class="c-purple">return</span> <span class="c-blue">Math</span><span class="c-white">.</span><span class="c-green">round</span><span class="c-white">(...);</span></div>
+            <div><span class="c-white">}</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="reveal">
+  <div class="container">
+    <div class="row align-items-center mb-5">
+      <div class="col-12 col-md-6 mb-4 mb-md-0">
+        <div class="section-label">About the Platform</div>
+        <h2 class="section-title">Why learn with DevNest?</h2>
+        <p class="section-sub">We built DevNest for learners who are serious about becoming web developers. No filler content — every lesson ties directly to building real things you can show in a portfolio.</p>
+      </div>
+      <div class="col-12 col-md-6">
+        <p class="section-sub">From writing your first HTML tag to building responsive layouts with Bootstrap, our curriculum follows a logical progression. You learn each technology in the right order, so everything clicks.</p>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="benefit-card">
+          <div class="benefit-icon"><i class="fas fa-code"></i></div>
+          <div class="benefit-title">Project-Based Learning</div>
+          <p class="benefit-text">Every module ends with a real project — not a quiz. You build things that look great in your portfolio.</p>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="benefit-card">
+          <div class="benefit-icon"><i class="fas fa-road"></i></div>
+          <div class="benefit-title">Structured Path</div>
+          <p class="benefit-text">HTML → CSS → JS → Bootstrap. The order matters. We've designed it so each course builds on the last.</p>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="benefit-card">
+          <div class="benefit-icon"><i class="fas fa-mobile-alt"></i></div>
+          <div class="benefit-title">Responsive by Default</div>
+          <p class="benefit-text">You'll learn to build sites that work beautifully on every screen — mobile, tablet, and desktop.</p>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="benefit-card">
+          <div class="benefit-icon"><i class="fas fa-certificate"></i></div>
+          <div class="benefit-title">Certificate on Completion</div>
+          <p class="benefit-text">Finish all four courses and earn a certificate you can share on LinkedIn and your CV.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="roadmap" class="reveal">
+  <div class="container">
+    <div class="row">
+      <div class="col-12 col-md-5 mb-5 mb-md-0">
+        <div class="section-label">Learning Path</div>
+        <h2 class="section-title">Your Roadmap to the Web</h2>
+        <p class="section-sub">Four steps, one destination: a fully equipped web developer. Follow this path in order and you'll never feel lost or overwhelmed.</p>
+      </div>
+      <div class="col-12 col-md-7">
+        <div class="roadmap-wrapper">
+          <div class="roadmap-line"></div>
+          <div class="roadmap-step">
+            <div class="roadmap-circle">1</div>
+            <div class="roadmap-card">
+              <div class="roadmap-tag" style="background:#fff4e5;color:#e34f26;">HTML</div>
+              <h4>HTML Fundamentals</h4>
+              <p>Learn the language of the web. Structure pages, embed media, build forms, and understand semantic markup.</p>
+            </div>
+          </div>
+          <div class="roadmap-step">
+            <div class="roadmap-circle">2</div>
+            <div class="roadmap-card">
+              <div class="roadmap-tag" style="background:#eef2ff;color:#264de4;">CSS</div>
+              <h4>CSS Mastery</h4>
+              <p>Style everything. Colors, typography, layouts, animations, Flexbox, and Grid — all the tools to make HTML beautiful.</p>
+            </div>
+          </div>
+          <div class="roadmap-step">
+            <div class="roadmap-circle">3</div>
+            <div class="roadmap-card">
+              <div class="roadmap-tag" style="background:#fffbeb;color:#ca8a04;">JavaScript</div>
+              <h4>JavaScript Pro</h4>
+              <p>Add logic and interactivity. Functions, arrays, DOM manipulation, events, and real programming concepts.</p>
+            </div>
+          </div>
+          <div class="roadmap-step">
+            <div class="roadmap-circle">4</div>
+            <div class="roadmap-card">
+              <div class="roadmap-tag" style="background:#f5f3ff;color:#7952b3;">Bootstrap</div>
+              <h4>Bootstrap UI</h4>
+              <p>Build production-ready responsive layouts fast. Grids, components, utilities — the industry standard framework.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="courses" class="reveal">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="section-label">Our Courses</div>
+      <h2 class="section-title">Everything You Need to Build the Web</h2>
+      <p class="section-sub mx-auto" style="max-width:520px">Four carefully crafted courses — each one a complete skill, each one a step forward.</p>
+    </div>
+
+    <div class="slider" id="courseSlider">
+      <div class="slide" id="slide-1">
+        <div class="slide-img-wrap">
+          <img src="https://picsum.photos/seed/html/800/400" alt="HTML Course" />
+          <div class="slide-lang-badge" style="background:#e34f26;">HTML</div>
+        </div>
+        <div class="slide-body">
+          <div class="slide-status-row">
+            <span class="status-badge" id="status-html"></span>
+            <span class="days-label" id="days-html"></span>
+          </div>
+          <div class="slide-title">HTML Fundamentals</div>
+          <p class="slide-desc">Master the building blocks of every webpage. Semantic tags, forms, tables, media, and accessibility best practices.</p>
+          <a href="#signup" class="slide-btn">Enroll Now</a>
+        </div>
+      </div>
+      <div class="slide" id="slide-2">
+        <div class="slide-img-wrap">
+          <img src="https://picsum.photos/seed/css/800/400" alt="CSS Course" />
+          <div class="slide-lang-badge" style="background:#264de4;">CSS</div>
+        </div>
+        <div class="slide-body">
+          <div class="slide-status-row">
+            <span class="status-badge" id="status-css"></span>
+            <span class="days-label" id="days-css"></span>
+          </div>
+          <div class="slide-title">CSS Mastery</div>
+          <p class="slide-desc">From basic selectors to advanced animations — Flexbox, Grid, custom properties, and responsive design.</p>
+          <a href="#signup" class="slide-btn">Enroll Now</a>
+        </div>
+      </div>
+      <div class="slide" id="slide-3">
+        <div class="slide-img-wrap">
+          <img src="https://picsum.photos/seed/js/800/400" alt="JavaScript Course" />
+          <div class="slide-lang-badge" style="background:#ca8a04;">JS</div>
+        </div>
+        <div class="slide-body">
+          <div class="slide-status-row">
+            <span class="status-badge" id="status-js"></span>
+            <span class="days-label" id="days-js"></span>
+          </div>
+          <div class="slide-title">JavaScript Pro</div>
+          <p class="slide-desc">Functions, arrays, DOM manipulation, events, and async programming. Real JavaScript for real projects.</p>
+          <a href="#signup" class="slide-btn">Enroll Now</a>
+        </div>
+      </div>
+      <div class="slide" id="slide-4">
+        <div class="slide-img-wrap">
+          <img src="https://picsum.photos/seed/bootstrap/800/400" alt="Bootstrap Course" />
+          <div class="slide-lang-badge" style="background:#7952b3;">Bootstrap</div>
+        </div>
+        <div class="slide-body">
+          <div class="slide-status-row">
+            <span class="status-badge" id="status-bs"></span>
+            <span class="days-label" id="days-bs"></span>
+          </div>
+          <div class="slide-title">Bootstrap UI</div>
+          <p class="slide-desc">Build polished, responsive sites in record time using Bootstrap's powerful grid and component library.</p>
+          <a href="#signup" class="slide-btn">Enroll Now</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="slider-dots">
+      <a href="#slide-1"><div class="slider-dot"></div></a>
+      <a href="#slide-2"><div class="slider-dot"></div></a>
+      <a href="#slide-3"><div class="slider-dot"></div></a>
+      <a href="#slide-4"><div class="slider-dot"></div></a>
+    </div>
+  </div>
+</section>
+
+<section id="signup" class="reveal">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-12 col-md-5 mb-5 mb-md-0">
+        <div class="section-label" style="color:rgba(255,255,255,0.7)">Get Started</div>
+        <h2 class="section-title" style="color:white">Create your free account</h2>
+        <p style="color:rgba(255,255,255,0.75);font-size:1.05rem;line-height:1.7">Join thousands of students building their web development skills. Sign up in under a minute and start your first lesson today.</p>
+        <div class="mt-4" style="color:rgba(255,255,255,0.8)">
+          <div class="mb-2"><i class="fas fa-check-circle me-2" style="color:#86efac"></i> Free access to HTML course</div>
+          <div class="mb-2"><i class="fas fa-check-circle me-2" style="color:#86efac"></i> Progress tracking dashboard</div>
+          <div class="mb-2"><i class="fas fa-check-circle me-2" style="color:#86efac"></i> Certificate on completion</div>
+        </div>
+      </div>
+      <div class="col-12 col-md-7">
+        <div class="form-card">
+          <h2>Create Account</h2>
+          <p>Start your web development journey today.</p>
+          <form id="signupForm" novalidate>
+            <div class="row g-3">
+              <div class="col-12 col-md-6">
+                <label class="form-label" for="name">Full Name</label>
+                <input class="form-control" type="text" id="name" placeholder="Enter your name" />
+                <div class="field-error" id="name-error">Full name is required</div>
+              </div>
+              <div class="col-12 col-md-6">
+                <label class="form-label" for="email">Email</label>
+                <input class="form-control" type="email" id="email" placeholder="Enter your email" />
+                <div class="field-error" id="email-error">Please enter a valid email</div>
+              </div>
+              <div class="col-12 col-md-6">
+                <label class="form-label" for="password">Password</label>
+                <input class="form-control" type="password" id="password" placeholder="Min. 6 characters" />
+                <div class="field-error" id="password-error">Password must be at least 6 characters</div>
+              </div>
+              <div class="col-12 col-md-6">
+                <label class="form-label" for="confirmPassword">Confirm Password</label>
+                <input class="form-control" type="password" id="confirmPassword" placeholder="Repeat password" />
+                <div class="field-error" id="confirm-error">Passwords do not match</div>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn-submit">Sign Up — It's Free</button>
+              </div>
+            </div>
+          </form>
+          <div class="success-msg" id="successMsg">
+            <i class="fas fa-check-circle me-2"></i> Account created! Welcome to DevNest.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="reveal">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="section-label">FAQ</div>
+      <h2 class="section-title">Common Questions</h2>
+      <p class="section-sub mx-auto" style="max-width:480px">Everything you need to know before you start.</p>
+    </div>
+    <div class="accordion mx-auto" style="max-width:760px" id="faqAccordion">
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+            Do I need any prior knowledge to start?
+          </button>
+        </h2>
+        <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">No prior experience needed. The HTML course starts from absolute zero — we assume you've never written a line of code before. Each course also assumes you completed the previous one.</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+            How long does each course take to complete?
+          </button>
+        </h2>
+        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">Each course is designed for 2–4 weeks of learning at 1 hour per day. HTML and CSS are on the shorter end; JavaScript is the most intensive. Bootstrap can be completed in about 1–2 weeks.</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+            Is there a certificate when I finish?
+          </button>
+        </h2>
+        <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">Yes — completing all four courses earns you a DevNest Web Development Certificate that you can download, share on LinkedIn, or include in your CV.</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+            Can I access the courses on my phone?
+          </button>
+        </h2>
+        <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">Absolutely. DevNest is fully responsive and works on any device. However, for hands-on coding exercises, we recommend using a laptop or desktop for the best experience.</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+            What if I get stuck? Is there support?
+          </button>
+        </h2>
+        <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">Every course has a Q&A section where instructors respond within 24 hours. You also get access to our community forum where fellow students share solutions and tips.</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6">
+            Are the courses really free?
+          </button>
+        </h2>
+        <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">The HTML course is 100% free with a free account. CSS, JavaScript, and Bootstrap are available with a Pro subscription — though we frequently offer free access windows. Sign up to stay informed.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="reveal">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>Dev<span>Nest</span></h3>
+        <p>Building web developers, one course at a time. Learn the real technologies, build real projects.</p>
+        <div class="social-links">
+          <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h4>Courses</h4>
+        <ul>
+          <li><a href="#courses">HTML Fundamentals</a></li>
+          <li><a href="#courses">CSS Mastery</a></li>
+          <li><a href="#courses">JavaScript Pro</a></li>
+          <li><a href="#courses">Bootstrap UI</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#">Documentation</a></li>
+          <li><a href="#">Community Forum</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Newsletter</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 By Mohammed Sobhy. All rights reserved.</div>
+      <div>Built with HTML · CSS · JavaScript · Bootstrap</div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
+
+
